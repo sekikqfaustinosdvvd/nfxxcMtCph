@@ -1,0 +1,11 @@
+import numpy as np
+
+# Generate a random array of size 10
+arr = np.random.randint(0, 100, 10)
+
+# Calculate the mean of the array
+mean = np.mean(arr)
+
+# Print the array and its mean
+print("Random array:", arr)
+print("Mean of the array:", mean)
